@@ -1,0 +1,40 @@
+#write how my day goes including getting ready(main part)
+#write out my day (moring, afternoon, evening), and then explain
+
+import time
+
+def print_step(action, duration=1.5):
+    """Prints a routine step and pauses to simulate time passing."""
+    print(f"✨ {action}")
+    time.sleep(duration)
+
+def morning_routine():
+    print("\n--- 🌅 MORNING ROUTINE ---")
+    print_step("Alarm goes off! Time to wake up and conquer the day.")
+    print_step("Doing my hair (getting my hair pretty and slick).")
+    print_step("Applying my lashes (keeping up with my self maintenance).")
+    print_step("Grabbing a quick breakfast and heading out the door.")
+
+    def school_day():
+        print("\n--- 🏫 SCHOOL TIME ---")
+        print_step("Arrived at school. Heading to morning classes.")
+        print_step("Lunch break! Hanging out with friends.")
+        print_step("Finishing up afternoon classes and wrapping up projects.")
+
+def evening_routine():
+    print("\n--- 🏡 AFTER SCHOOL & EVENING ---")
+    print_step("Heading home! Changing into comfy clothes immediately.")
+    print_step("Relaxing, eating dinner, and winding down.")
+    print_step("Taking off my lashes and doing my nighttime skincare.")
+    print_step("Crawling into bed. Day complete! 😴")
+
+def run_my_day():
+    print("🚀 Starting your daily routine simulation...")
+    morning_routine()
+    school_day:()
+    evening_routine()
+    print("\n🎉 Goodnight! See you tomorrow.")
+
+# Run the routine
+if __name__ == "__main__":
+    run_my_day()
